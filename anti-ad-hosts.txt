@@ -7873,7 +7873,6 @@
 0.0.0.0 accountsgraphicsincriminate.com
 0.0.0.0 accoybrava.com
 0.0.0.0 accredencisive.top
-0.0.0.0 accruewell.pro
 0.0.0.0 accscdn.m.taobao.com
 0.0.0.0 accumula.actonservice.com
 0.0.0.0 accumulatecarefullysuction.com
@@ -15432,6 +15431,7 @@
 0.0.0.0 analytics.cosmonova.net
 0.0.0.0 analytics.crazygames.com
 0.0.0.0 analytics.crowdkeep.com
+0.0.0.0 analytics.csasecurityapp.com
 0.0.0.0 analytics.cyrillus.be
 0.0.0.0 analytics.cyrillus.ch
 0.0.0.0 analytics.cyrillus.com
@@ -23529,6 +23529,7 @@
 0.0.0.0 briggie.org
 0.0.0.0 bright-depression.pro
 0.0.0.0 bright-yieldenance.pro
+0.0.0.0 brightcapitgate-pro.pages.dev
 0.0.0.0 brightcloudridge.com
 0.0.0.0 brightcoremind.com
 0.0.0.0 brightdata.com
@@ -24891,6 +24892,7 @@
 0.0.0.0 caknmq.rotita.com
 0.0.0.0 cakzbbrjeagxl.online
 0.0.0.0 cal.meizu.com
+0.0.0.0 calabvent-pro.pages.dev
 0.0.0.0 calamityfortuneaudio.com
 0.0.0.0 calamitymyselfprong.com
 0.0.0.0 calamitynineteenthglide.com
@@ -25060,8 +25062,6 @@
 0.0.0.0 candlefingergrandparents.com
 0.0.0.0 candlequestionableeffeminate.com
 0.0.0.0 candlingrecords.com
-0.0.0.0 candor-dividholden.pro
-0.0.0.0 candordividholden-uk.pro
 0.0.0.0 candy.sees.com
 0.0.0.0 cane.intel.cn
 0.0.0.0 canekilttantrum.com
@@ -28726,7 +28726,6 @@
 0.0.0.0 confinementroguerecital.com
 0.0.0.0 confirm.aon.com
 0.0.0.0 confirm.ptvgroup.com
-0.0.0.0 confirmation-advanced-reserv538926.com
 0.0.0.0 confirmational.com
 0.0.0.0 confirmglobal.com
 0.0.0.0 confirmit.com
@@ -34018,7 +34017,6 @@
 0.0.0.0 deltadigs.com
 0.0.0.0 deltagrecque.com
 0.0.0.0 deltalcherup.com
-0.0.0.0 deltanzio-pro-760.com
 0.0.0.0 deltaoutline8.com
 0.0.0.0 deltraff.com
 0.0.0.0 deludersottage.com
@@ -42871,7 +42869,6 @@
 0.0.0.0 finreporter.net
 0.0.0.0 finterra-tech.pro
 0.0.0.0 finterrabe.pro
-0.0.0.0 finzy7-ad49.sbs
 0.0.0.0 finzy9-ad37.sbs
 0.0.0.0 fiorewonyhade.online
 0.0.0.0 fioronexo.pro
@@ -49772,7 +49769,6 @@
 0.0.0.0 hl.dyq.cn
 0.0.0.0 hl.kuzu.com
 0.0.0.0 hl.quw18.com
-0.0.0.0 hl1n.pro
 0.0.0.0 hl2rcv.adobe.com
 0.0.0.0 hlagkl.vinatis.com
 0.0.0.0 hlaukhywawaqi.site
@@ -76731,7 +76727,6 @@
 0.0.0.0 oxvdjvdteyeai.online
 0.0.0.0 oxveanosyulhr.site
 0.0.0.0 oxvmctwdsernj.site
-0.0.0.0 oxvurilzsoftware-pro.pages.dev
 0.0.0.0 oxwpsqfoyaxkc.website
 0.0.0.0 oxwsfitucxc.in
 0.0.0.0 oxwsggbacrrdl.website
@@ -102352,7 +102347,6 @@
 0.0.0.0 text.mitarbeiterangebote.de
 0.0.0.0 text.rahmenvereinbarungen.de
 0.0.0.0 text6film.com
-0.0.0.0 textads.biz
 0.0.0.0 textads.madisonavenue.com
 0.0.0.0 textads.sexmoney.com
 0.0.0.0 textbookextremelycivic.com
@@ -102477,6 +102471,7 @@
 0.0.0.0 thairsqojopzz.online
 0.0.0.0 thakdsafoqczb.space
 0.0.0.0 thalesgroup-events.com
+0.0.0.0 thalvoxboost-click.pages.dev
 0.0.0.0 thanecityfc.spyn.co
 0.0.0.0 thank-you.io
 0.0.0.0 thankdilapidation.com
@@ -107292,6 +107287,7 @@
 0.0.0.0 truffle.one
 0.0.0.0 trugaze.io
 0.0.0.0 truiedqxeixlt.site
+0.0.0.0 truly1-ad63.cfd
 0.0.0.0 trulysuitedcharges.com
 0.0.0.0 trumpgorry.com
 0.0.0.0 trunblock.com
@@ -116123,7 +116119,6 @@
 0.0.0.0 www.abeacon.cn
 0.0.0.0 www.abeacon.com
 0.0.0.0 www.accidentadvicehelpline.co.uk
-0.0.0.0 www.accruewell.pro
 0.0.0.0 www.acint.net
 0.0.0.0 www.acloud.com
 0.0.0.0 www.acspaces.ero-advertising.com
@@ -116459,6 +116454,7 @@
 0.0.0.0 www.breakingless.pro
 0.0.0.0 www.bright-yieldenance.pro
 0.0.0.0 www.brightadnetwork.com
+0.0.0.0 www.brightcapitgate-pro.pages.dev
 0.0.0.0 www.brightkeepsomery.pro
 0.0.0.0 www.brightpathora.pro
 0.0.0.0 www.brightstardv.pro
@@ -116477,8 +116473,7 @@
 0.0.0.0 www.bybymey.pro
 0.0.0.0 www.c77777777.com
 0.0.0.0 www.cadvision.com
-0.0.0.0 www.candor-dividholden.pro
-0.0.0.0 www.candordividholden-uk.pro
+0.0.0.0 www.calabvent-pro.pages.dev
 0.0.0.0 www.casee.cn
 0.0.0.0 www.cash4downloads.com
 0.0.0.0 www.cata.ero-advertising.com
@@ -116536,7 +116531,6 @@
 0.0.0.0 www.codesoftchina.com
 0.0.0.0 www.coin-ad.com
 0.0.0.0 www.coinhive.com
-0.0.0.0 www.confirmation-advanced-reserv538926.com
 0.0.0.0 www.contextuads.com
 0.0.0.0 www.cooguo.com
 0.0.0.0 www.cool-downloads.com
@@ -116600,7 +116594,6 @@
 0.0.0.0 www.dctrk.datedeskads.com
 0.0.0.0 www.deft-thriftovane.pro
 0.0.0.0 www.deltacoregpt.pro
-0.0.0.0 www.deltanzio-pro-760.com
 0.0.0.0 www.destinationurl.com
 0.0.0.0 www.deta.ero-advertising.com
 0.0.0.0 www.devout-check-pass.base44.app
@@ -116738,7 +116731,6 @@
 0.0.0.0 www.finetorexsystem.pro
 0.0.0.0 www.finterra-tech.pro
 0.0.0.0 www.finterrabe.pro
-0.0.0.0 www.finzy7-ad49.sbs
 0.0.0.0 www.finzy9-ad37.sbs
 0.0.0.0 www.fioronexo.pro
 0.0.0.0 www.fireads.online
@@ -116874,7 +116866,6 @@
 0.0.0.0 www.hit-counter-download.com
 0.0.0.0 www.hitslink.com
 0.0.0.0 www.hjkl888.com
-0.0.0.0 www.hl1n.pro
 0.0.0.0 www.hldwmly.com
 0.0.0.0 www.hlnreport365.pro
 0.0.0.0 www.hmnjf.com
@@ -117248,7 +117239,6 @@
 0.0.0.0 www.ouroxiatrade.pro
 0.0.0.0 www.outbrain.com
 0.0.0.0 www.overturechina.com
-0.0.0.0 www.oxvurilzsoftware-pro.pages.dev
 0.0.0.0 www.ozarixtrade5pro.com
 0.0.0.0 www.pagechoice.net
 0.0.0.0 www.pagepeel.ero-advertising.com
@@ -117560,6 +117550,7 @@
 0.0.0.0 www.tex.ero-advertising.com
 0.0.0.0 www.text-link-ads.com
 0.0.0.0 www.textlinkads.com
+0.0.0.0 www.thalvoxboost-click.pages.dev
 0.0.0.0 www.thering.cn
 0.0.0.0 www.thriftidom-uk.pro
 0.0.0.0 www.thriftivery.pro
@@ -117606,6 +117597,7 @@
 0.0.0.0 www.tripadvisor.approved-4797-vacations.online
 0.0.0.0 www.trourted.pro
 0.0.0.0 www.trueshelterju.pro
+0.0.0.0 www.truly1-ad63.cfd
 0.0.0.0 www.trusteangpt-ch.pro
 0.0.0.0 www.ttcdn.cn
 0.0.0.0 www.ttnet.yandex.com.tr
@@ -117859,6 +117851,7 @@
 0.0.0.0 www.zjjgtz.com
 0.0.0.0 www.zjsyawqj.cn
 0.0.0.0 www.zlne800.com
+0.0.0.0 www.zondagpt-click.pages.dev
 0.0.0.0 www.zopeynxv.top
 0.0.0.0 www.zoposai.pro
 0.0.0.0 www.zreder.com
@@ -122305,6 +122298,7 @@
 0.0.0.0 zombieslayer-alternate.kano.link
 0.0.0.0 zombieslayer.kano.link
 0.0.0.0 zomhfzodazcnz.space
+0.0.0.0 zondagpt-click.pages.dev
 0.0.0.0 zonealta.com
 0.0.0.0 zonedummy.com
 0.0.0.0 zonedustertractor.com
